@@ -18,7 +18,7 @@
 # Defaults to docker.io/apache/incubator-kie-sandbox-dev-deployment-base (check env/index.js)
 ARG BUILDER_IMAGE_ARG
 
-FROM --platform=linux/amd64 ${BUILDER_IMAGE_ARG}
+FROM ${BUILDER_IMAGE_ARG}
 
 USER root
 
